@@ -1,1 +1,19 @@
-
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:orientation="vertical"
+    android:padding="16dp" android:background="@drawable/widget_bg">
+    <TextView android:id="@+id/widget_day" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="РАСПИСАНИЕ"
+        android:textColor="#4382FF" android:textSize="12sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/widget_current" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="6dp"
+        android:text="Добавьте уроки в приложении" android:textColor="#FFFFFF"
+        android:textSize="23sp" android:textStyle="bold" android:maxLines="2"/>
+    <TextView android:id="@+id/widget_next" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="5dp"
+        android:text="Далее: —" android:textColor="#B8B8B8" android:textSize="14sp"/>
+    <TextView android:id="@+id/widget_list" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="10dp"
+        android:text="Откройте приложение, чтобы настроить расписание"
+        android:textColor="#BDBDBD" android:textSize="12sp" android:maxLines="4"/>
+</LinearLayout>
